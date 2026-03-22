@@ -1,0 +1,118 @@
+"Credits To All Developers/Modders/Games/Builds/Sounds that are used in this build."
+"About this mod: Doc's Sound Pack for Project Brutality focuses on High Quality sounds to give your ears a satisfying punch. Originally Ravik's Badass Sounds."
+________________________________________________________________________________
+Alphabetical Order: Peeps!
+
+- Generic name guy for his mod Flashlight++
+- JM2090 for helping me with Armor2 scripts.
+- Jp_valle20/Doom for the modified titles. and for his low health mod and credits to JM2098 for helping.
+- "PC1073 for sounds.(ORIGINAL CONCEPT) I have taken over his sounds pack with permission years ago and made it into my own sound pack."
+- Doc for current maintenance and sound implementation in Doc's Sound Pack for Project Brutality.
+- Ravik for creating the original Ravik's Badass Sounds Build.
+- TiberiumSoul for sounds. (RIP man you were a cool dude and an awesome talented sound designer.)
+- Wolvexus for sounds.
+- Xortt for the Bullet Time X mod.
+________________________________________________________________________________
+Alphabetical Order: "Game sounds from titles that were used in this sound pack"
+
+- Alien: Isolation.
+- Apex Legends.
+- Atomic Heart.
+- Battlefield 1.
+- Battlefield 4. 
+- Battlefield V. 
+- BlackOps. 
+- Brutalv21 Arthurs Edition.
+- Brutal Doom Platinum v4.0.
+- Brutal Doom Brutalv22test3.
+- Brutal Pack V10.
+- Bulletstorm. 
+- Call of Doom TARKOV.
+- Call of Duty Advanced Warfare.
+- Call of Duty Blsck Ops 4.
+- Call of Duty Black Ops Cold War.
+- Call of Duty Inifite Warefare.
+- Call of Duty Modern Warfare 2019.
+- Call of Duty Modern Warfare II.
+- Call of Duty WWII.
+- CJs NCWaveAttack.
+- Crysis 2 Remastered.
+- CyberPunk2077.
+- Deep Rock Galactic.
+- Divine Frequency.
+- DOOM+DOOM 2.
+- Doom 3. 
+- Doom 2016. 
+- Doom Eternal + HeartFireDOOMETERNALWeaponSound mod.
+- EOA-Eternal. 
+- Escape From Tarkov.
+- EVP. 
+- Fallout 3.
+- Fallout New Vegas.
+- Fallout 4, Eviscerate Weapons Sounds Redesigned + Resound Project + Gun Sound Overhaul.
+- Fallout Shelter.
+- Fortnite. 
+- Gunfire Reborn.
+- Half-Life Alyx.
+- Half-Life.
+- Half-Life 2 + HL2 Weapon Sound Overhaul 2 + Real Weapons Sounds.
+- HaloDoom.
+- Hit-Explosives + hitman47101 New Vegas Weapons And Animations Mods.
+- GDC 2024 Game Audio Bundle.
+- Generation Zero.
+- Gears of War 3.
+- Halo Reach.
+- Inferno Sulture.
+- Insurgency: Sandstorm.
+- Insanity's Requiem Mk.2.
+- Leds Generic weapon mod. 
+- Left4Dead2 + Cinematic Weapon Sounds mod.
+- LitDoom. 
+- Lost In Darkness.
+- Metal Ops.
+- Metro Exodus.
+- Mirror's Edge.
+- Necromunda: Hired Gun.
+- Painkiller.
+- PB Addictive Weapon Pack Spawners.
+- Pixabay.
+- Planet Side 2.
+- Project-Complexity.
+- Project Malice.
+- Protocol Disposable.
+- PUBG.
+- Quake. 
+- RAGE.
+- RAGE 2.
+- Remnant 2.
+- Resurrection Of Dawn.
+- RescopicSounds + Sci-Fi High Quality Sounds.
+- Rogue Company. 
+- R.O.N.
+- Teamson & Oleh's Bullet and Grenade Impact Sounds From Stalker Anomaly GAMMA.
+- The Callisto Protocol.
+- The Elder Scrolls III: Morrowind.
+- The Elder Scrolls V: Skyrim, Castigate by Satafinix.
+- The Outer Worlds.
+- Schism.
+- Selaco.
+- Singularity.
+- Siren.
+- Slayers Rampage.
+- Sniper Ghost Warrior 3.
+- Somewhere In Hell.
+- SONNISS.
+- Space Hulk Deathwing.
+- Squad.
+- S.T.A.L.K.E.R. ANOMALY + Remington 7615 mod by Bert, Billwa, Juan, TheDJ.
+- S.T.A.L.K.E.R. ANOMALY G.A.M.M.A.
+- S.T.A.L.K.E.R. 2
+- Stalker I.W.P.
+- Strange Brigade.
+- System Shock. (Remake)
+- Ultimate Weapon Sound Effects.
+- Unreal Engine 4.
+- Warhammer 40,000 Boltgun. 
+- Wrath Aeon of Ruin.
+- XBOX (Original) Microsoft.
+- Zrift Chasm in Doom, Legacy Edition mod.

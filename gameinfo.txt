@@ -1,0 +1,4 @@
+STARTUPTITLE = "Doc's Sound Pack for Project Brutality"
+STARTUPCOLORS = "70000", "00000"
+STARTUPTYPE = "Hexen"
+NoRandomPlayerClass = True
